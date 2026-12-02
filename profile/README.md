@@ -1,0 +1,41 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/krilikd-factory.png" alt="KRILIKD Factory" width="150">
+</p>
+
+<h2 align="center">KRILIKD Factory</h2>
+
+<p align="center"><b>Root tools for OnePlus that work as one system — a tuning module, a Zygisk and a kernel.</b><br>
+<sub>Инструменты для root на OnePlus, которые работают как одна система: модуль оптимизации, Zygisk и ядро.</sub></p>
+
+<p align="center">
+  <a href="https://t.me/AutoSystemBoost"><img src="https://img.shields.io/badge/Telegram-AutoSystemBoost-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/krilikd-factory/AutoSystemBoost/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=for-the-badge&logo=github&label=ASB%20stars&color=16a34a" alt="ASB stars"></a>
+  <a href="https://github.com/krilikd-factory/AutoSystemBoost/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=for-the-badge&logo=github&label=ASB%20downloads&color=0f766e" alt="ASB downloads"></a>
+</p>
+
+---
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/banner.png" alt="AutoSystemBoost" width="100%"></a>
+<h3><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></h3>
+<sub>🛸 Adaptive tuning module: Smart mode that learns your day, native governor, thermal and battery control, built-in DSP, camera, network, honest diagnostics.</sub><br><br>
+<a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=flat-square&label=release&color=16a34a" alt="release"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/KriZygisk/master/banner.png" alt="KriZygisk" width="100%"></a>
+<h3><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></h3>
+<sub>🧬 One Zygisk for both module APIs on every root manager: crash protection, boot-loop guard, the KRILIKD exec gate, under 600 KB installed.</sub><br><br>
+<a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&label=release&color=16a34a" alt="release"></a>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/KRILIKD-kernel/main/docs/assets/banner.png" alt="KRILIKD Kernel" width="100%"></a>
+<h3><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></h3>
+<sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, BORE + ADIOS, Re-Kernel and the exec gate for KriZygisk. Pinned, reproducible CI builds.</sub><br><br>
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&label=release&color=16a34a" alt="release"></a>
+</td>
+</tr>
+</table>
+
+### 🔗 How they fit together
