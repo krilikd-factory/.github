@@ -38,4 +38,19 @@
 </tr>
 </table>
 
-### 🔗 How they fit together
+### 🔗 How they fit together · Как они связаны
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/stack.svg" alt="KRILIKD Kernel → exec gate → KriZygisk → Zygisk → AutoSystemBoost; ASB steers the kernel's wakeup blocker, Re-Kernel and SDP 900" width="100%">
+</p>
+
+Each project works on its own; together the kernel hands Zygote to KriZygisk without tracing init, KriZygisk serves ASB's Zygisk features, and ASB reads and steers the kernel's power features.
+<br><sub>Каждый проект работает сам по себе; вместе ядро передаёт Zygote в KriZygisk без трассировки init, KriZygisk обслуживает Zygisk-функции ASB, а ASB управляет энергетическими функциями ядра.</sub>
+
+### 💬 Community · Сообщество
+
+- Telegram group with test builds, kernels and support — **[t.me/AutoSystemBoost](https://t.me/AutoSystemBoost)**
+- Bugs and ideas — the **Issues** of each repository, with an `asbdiag` report attached
+- Made by **[Dima Krylov (@krilikd)](https://github.com/krilikd)**
+
+<p align="center"><sub>KRILIKD Factory · OnePlus · root · open source</sub></p>
