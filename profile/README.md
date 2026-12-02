@@ -13,10 +13,10 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="96"></a>
-<h3><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></h3>
-<sub>🛸 Adaptive tuning module: Smart mode that learns your day, native governor, thermal and battery control, built-in DSP, camera, network, honest diagnostics.</sub><br><br>
-<a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=flat-square&label=release&color=16a34a" alt="release"></a>
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="96"></a>
+<h3><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></h3>
+<sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, BORE + ADIOS, Re-Kernel and the exec gate for KriZygisk. Pinned, reproducible CI builds.</sub><br><br>
+<a href="https://github.com/krilikd-factory/KRILIKD-kernel/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="96"></a>
@@ -25,10 +25,10 @@
 <a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="96"></a>
-<h3><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></h3>
-<sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, BORE + ADIOS, Re-Kernel and the exec gate for KriZygisk. Pinned, reproducible CI builds.</sub><br><br>
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&label=release&color=16a34a" alt="release"></a>
+<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="96"></a>
+<h3><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></h3>
+<sub>🛸 Adaptive tuning module: Smart mode that learns your day, native governor, thermal and battery control, built-in DSP, camera, network, honest diagnostics.</sub><br><br>
+<a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 </tr>
 </table>
