@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/factory_banner.svg" alt="KRILIKD FACTORY — root tools for OnePlus that work as one system" width="100%">
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_top.svg" alt="KRILIKD FACTORY: root tools for OnePlus that work as one system" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_l.svg" alt="KRILIKD FACTORY" width="36.719%" align="top"></a><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_kernel.svg" alt="KRILIKD Kernel" width="19.766%" align="top"></a><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_kz.svg" alt="KriZygisk" width="21.094%" align="top"></a><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_asb.svg" alt="AutoSystemBoost" width="22.422%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/factory_foot.svg" alt="KRILIKD FACTORY" width="100%" align="top"></a>
 </p>
 
 <p align="center">
@@ -13,10 +15,10 @@
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="96"></a>
-<h3><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></h3>
+<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="96"></a>
+<h3><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></h3>
 <sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, BORE + ADIOS, Re-Kernel and the exec gate for KriZygisk. Pinned, reproducible CI builds.</sub><br><br>
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&label=release&color=16a34a" alt="release"></a>
+<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="96"></a>
@@ -39,7 +41,7 @@
 <a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_top.svg" alt="One system: the full stack" width="100%" align="top"></a>
 <a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_asb.svg" alt="AutoSystemBoost" width="100%" align="top"></a>
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kz.svg" alt="KriZygisk" width="100%" align="top"></a>
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
 </p>
 
 Each project works on its own; together the kernel hands Zygote to KriZygisk without tracing init, KriZygisk serves ASB's Zygisk features, and ASB reads and steers the kernel's power features.
