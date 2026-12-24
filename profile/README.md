@@ -17,13 +17,13 @@
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="96"></a>
 <h3><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></h3>
-<sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, BORE + ADIOS, Re-Kernel and the exec gate for KriZygisk. Pinned, reproducible CI builds.</sub><br><br>
+<sub>⚡ GKI kernels for OnePlus: KernelSU-Next, SUSFS, NoMount, VPN Hide, BORE + ADIOS, Re-Kernel, calmer sleep and the exec gate for KriZygisk. Pinned, reproducible CI builds with a boot-safety check.</sub><br><br>
 <a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="96"></a>
 <h3><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></h3>
-<sub>🧬 One Zygisk for both module APIs on every root manager: crash protection, boot-loop guard, the KRILIKD exec gate, under 600 KB installed.</sub><br><br>
+<sub>🧬 One Zygisk for both module APIs on every root manager: hiding of its own traces, crash protection, boot-loop guard, root settings applied at once, the KRILIKD exec gate, ≈690 KB installed.</sub><br><br>
 <a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&label=release&color=16a34a" alt="release"></a>
 </td>
 <td width="33%" valign="top" align="center">
