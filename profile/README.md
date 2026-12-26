@@ -66,13 +66,13 @@
 <a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
 </p>
 
-Each project works on its own. Together: the kernel ships the SUSFS that KriSUFS drives and hands Zygote to KriZygisk through the exec gate; KriSUFS hides mounts, paths and the stack's Zygisk libraries and yields the attestation properties to KRINTEGRITY; KriZygisk loads KRINTEGRITY's Play Integrity part and serves ASB's Zygisk features; ASB reads and steers the kernel's power features. One owner per surface.
-<br><sub>Каждый проект работает сам по себе. Вместе: ядро несёт SUSFS, которым управляет KriSUFS, и передаёт Zygote в KriZygisk через exec gate; KriSUFS скрывает монтирования, пути и Zygisk-библиотеки стека и уступает свойства аттестации KRINTEGRITY; KriZygisk загружает Play Integrity-часть KRINTEGRITY и обслуживает Zygisk-функции ASB; ASB читает и настраивает энергетические функции ядра. Один владелец на поверхность.</sub>
+Each project works on its own. Together: the kernel ships the SUSFS that KriSUFS drives and hands Zygote to KriZygisk through the exec gate; KriSUFS hides mounts, paths and the stack's Zygisk libraries and yields the attestation properties to KRINTEGRITY; KriZygisk loads KRINTEGRITY's Play Integrity part and serves ASB's Zygisk features; ASB reads and steers the kernel's power features. One owner per surface: no two modules write the same property, mount or node.
+<br><sub>Каждый проект работает сам по себе. Вместе: ядро несёт SUSFS, которым управляет KriSUFS, и передаёт Zygote в KriZygisk через exec gate; KriSUFS скрывает монтирования, пути и Zygisk-библиотеки стека и уступает свойства аттестации KRINTEGRITY; KriZygisk загружает Play Integrity-часть KRINTEGRITY и обслуживает Zygisk-функции ASB; ASB читает и настраивает энергетические функции ядра. Один владелец на поверхность: два модуля не меняют одно и то же свойство, монтирование или узел.</sub>
 
 ### 💬 Community · Сообщество
 
 - Telegram group with test builds, kernels and support — **[t.me/KRILIKD](https://t.me/KRILIKD)**
-- Bugs and ideas — the **Issues** of each repository. Logs go privately to [@KRILIKD_AI](https://t.me/KRILIKD_AI) or the [Bugs topic](https://t.me/KRILIKD/3), never into a public issue: the bot answers with a log number to write there
+- Bugs and ideas — the **Issues** of each repository. Logs go privately to [@KRILIKD_AI](https://t.me/KRILIKD_AI) or the [Bugs topic](https://t.me/KRILIKD/3), never into a public issue. The bot answers with a log number: write that number in the issue
 - Made by **[Dima Krylov (@krilikd)](https://github.com/krilikd)**
 
 <p align="center"><sub>KRILIKD FACTORY · OnePlus · root · open source</sub></p>
