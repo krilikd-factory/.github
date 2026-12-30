@@ -17,8 +17,8 @@
 <td align="center"><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="72"></a><br><sub><code>KERNEL&nbsp;SPACE</code></sub></td>
 <td width="100%">
 <b><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
-<br><sub>⚡ Custom GKI kernels for OnePlus: KernelSU-Next, SUSFS, BORE + ADIOS, the exec gate.</sub>
-<br><sub>Кастомные GKI-ядра для OnePlus: KernelSU-Next, SUSFS, BORE + ADIOS, exec gate.</sub>
+<br><sub>⚡ Custom GKI kernels for OnePlus: SukiSU Nova or KernelSU-Next, SUSFS, BORE + ADIOS, the exec gate.</sub>
+<br><sub>Кастомные GKI-ядра для OnePlus: SukiSU Nova или KernelSU-Next, SUSFS, BORE + ADIOS, exec gate.</sub>
 </td>
 </tr>
 <tr>
