@@ -1,0 +1,39 @@
+name: Total downloads badge
+
+# Downloads of all public repositories together, for the badge in profile/README.md.
+# The number lives in the branch "badges", so main keeps only real changes.
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: total-downloads
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Count and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/total_downloads.py "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/downloads.json"
+          if git ls-remote --exit-code --heads origin badges >/dev/null; then
+            git fetch --depth=1 origin badges
+            git checkout -B badges FETCH_HEAD
+          else
+            git checkout --orphan badges
+            git rm -rfq .
+          fi
+          cp "$RUNNER_TEMP/downloads.json" downloads.json
+          git add downloads.json
+          if git diff --cached --quiet; then echo "Same number, nothing to publish"; exit 0; fi
+          git -c user.name=krilikd -c user.email=240499721+krilikd@users.noreply.github.com commit -m "Total downloads"
+          git push origin badges
