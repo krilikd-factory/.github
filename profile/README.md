@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/KRILIKD"><img src="https://img.shields.io/badge/Telegram-KRILIKD%20FACTORY-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/krilikd-factory/AutoSystemBoost/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=for-the-badge&logo=github&label=ASB%20stars&color=16a34a" alt="ASB stars"></a>
-  <a href="https://github.com/krilikd-factory/AutoSystemBoost/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=for-the-badge&logo=github&label=ASB%20downloads&color=0f766e" alt="ASB downloads"></a>
+  <a href="https://t.me/KRILIKD"><img src="https://img.shields.io/badge/Telegram-KRILIKD%20FACTORY-229ED9?style=for-the-badge&labelColor=0b1f17&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/krilikd-factory/AutoSystemBoost/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=for-the-badge&labelColor=0b1f17&logo=github&label=ASB%20stars&color=16a34a" alt="ASB stars"></a>
+  <a href="https://github.com/krilikd-factory/AutoSystemBoost/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=for-the-badge&labelColor=0b1f17&logo=github&label=ASB%20downloads&color=0f766e" alt="ASB downloads"></a>
 </p>
 
 ---
@@ -16,41 +16,46 @@
 <tr>
 <td align="center"><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="72"></a><br><sub><code>KERNEL&nbsp;SPACE</code></sub></td>
 <td width="100%">
-<b><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
+<b><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></b>
 <br><sub>⚡ Custom Android GKI kernels with built-in root, SUSFS, BORE + ADIOS, the exec gate.</sub>
 <br><sub>Кастомные GKI-ядра для Android со встроенным root, SUSFS, BORE + ADIOS, exec gate.</sub>
+<br><br><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=for-the-badge&labelColor=0b1f17&logo=github&logoColor=34d399&label=release&color=00875f" alt="Latest release of KRILIKD-KERNEL"></a> <a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/KRILIKD-KERNEL/total?style=for-the-badge&labelColor=0b1f17&label=%E2%AC%87&color=0f766e" alt="Downloads of KRILIKD-KERNEL"></a> <a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/KRILIKD-KERNEL?style=for-the-badge&labelColor=0b1f17&label=%E2%98%85&color=9a6b0c" alt="Stars of KRILIKD-KERNEL"></a>
 </td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/krilikd-factory/KriSUSFS"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krisusfs.png" alt="KriSUSFS" width="72"></a><br><sub><code>ROOT&nbsp;HIDING</code></sub></td>
 <td width="100%">
-<b><a href="https://github.com/krilikd-factory/KriSUSFS">KriSUSFS</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KriSUSFS"><img src="https://img.shields.io/badge/source-GitHub-6b7280?style=flat-square" alt="source on GitHub"></a>
+<b><a href="https://github.com/krilikd-factory/KriSUSFS">KriSUSFS</a></b>
 <br><sub>👁 Lean SUSFS root hiding: mounts, paths, maps, uname.</sub>
 <br><sub>Лёгкое скрытие root на SUSFS: монтирования, пути, maps, uname.</sub>
+<br><br><a href="https://github.com/krilikd-factory/KriSUSFS/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriSUSFS?style=for-the-badge&labelColor=0b1f17&logo=github&logoColor=34d399&label=release&color=00875f" alt="Latest release of KriSUSFS"></a> <a href="https://github.com/krilikd-factory/KriSUSFS/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/KriSUSFS/total?style=for-the-badge&labelColor=0b1f17&label=%E2%AC%87&color=0f766e" alt="Downloads of KriSUSFS"></a> <a href="https://github.com/krilikd-factory/KriSUSFS/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/KriSUSFS?style=for-the-badge&labelColor=0b1f17&label=%E2%98%85&color=9a6b0c" alt="Stars of KriSUSFS"></a>
 </td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="72"></a><br><sub><code>ZYGOTE&nbsp;RUNTIME</code></sub></td>
 <td width="100%">
-<b><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
+<b><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></b>
 <br><sub>🧬 One Zygisk for both module APIs on every root manager.</sub>
 <br><sub>Один Zygisk для обоих API модулей на любом root-менеджере.</sub>
+<br><br><a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=for-the-badge&labelColor=0b1f17&logo=github&logoColor=34d399&label=release&color=00875f" alt="Latest release of KriZygisk"></a> <a href="https://github.com/krilikd-factory/KriZygisk/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/KriZygisk/total?style=for-the-badge&labelColor=0b1f17&label=%E2%AC%87&color=0f766e" alt="Downloads of KriZygisk"></a> <a href="https://github.com/krilikd-factory/KriZygisk/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/KriZygisk?style=for-the-badge&labelColor=0b1f17&label=%E2%98%85&color=9a6b0c" alt="Stars of KriZygisk"></a>
 </td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krintegrity.png" alt="KRINTEGRITY" width="72"></a><br><sub><code>ATTESTATION</code></sub></td>
 <td width="100%">
-<b><a href="https://github.com/krilikd-factory/KRINTEGRITY">KRINTEGRITY</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://img.shields.io/badge/source-GitHub-6b7280?style=flat-square" alt="source on GitHub"></a>
+<b><a href="https://github.com/krilikd-factory/KRINTEGRITY">KRINTEGRITY</a></b>
 <br><sub>🔑 Play Integrity, keystore attestation and root hiding in one module.</sub>
 <br><sub>Play Integrity, аттестация keystore и скрытие root одним модулем.</sub>
+<br><br><a href="https://github.com/krilikd-factory/KRINTEGRITY/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRINTEGRITY?style=for-the-badge&labelColor=0b1f17&logo=github&logoColor=34d399&label=release&color=00875f" alt="Latest release of KRINTEGRITY"></a> <a href="https://github.com/krilikd-factory/KRINTEGRITY/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/KRINTEGRITY/total?style=for-the-badge&labelColor=0b1f17&label=%E2%AC%87&color=0f766e" alt="Downloads of KRINTEGRITY"></a> <a href="https://github.com/krilikd-factory/KRINTEGRITY/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/KRINTEGRITY?style=for-the-badge&labelColor=0b1f17&label=%E2%98%85&color=9a6b0c" alt="Stars of KRINTEGRITY"></a>
 </td>
 </tr>
 <tr>
 <td align="center"><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="72"></a><br><sub><code>SYSTEM&nbsp;SERVICE</code></sub></td>
 <td width="100%">
-<b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b> &nbsp;<a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
+<b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b>
 <br><sub>🛸 Adaptive Android tuning: Smart mode that learns your day.</sub>
 <br><sub>Адаптивная настройка Android: режим «Смарт», который учится на вашем дне.</sub>
+<br><br><a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=for-the-badge&labelColor=0b1f17&logo=github&logoColor=34d399&label=release&color=00875f" alt="Latest release of AutoSystemBoost"></a> <a href="https://github.com/krilikd-factory/AutoSystemBoost/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=for-the-badge&labelColor=0b1f17&label=%E2%AC%87&color=0f766e" alt="Downloads of AutoSystemBoost"></a> <a href="https://github.com/krilikd-factory/AutoSystemBoost/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=for-the-badge&labelColor=0b1f17&label=%E2%98%85&color=9a6b0c" alt="Stars of AutoSystemBoost"></a>
 </td>
 </tr>
 </table>
